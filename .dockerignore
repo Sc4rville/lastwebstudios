@@ -28,6 +28,8 @@ data
 # ── matière client, journaux d'équipe, vitrine, rapports, tests : inutiles au cockpit ──
 closing
 sessions
+# the landing-page service for media buyers: its own package, not part of the cockpit
+lpws
 website
 NIGHT
 .oss-build

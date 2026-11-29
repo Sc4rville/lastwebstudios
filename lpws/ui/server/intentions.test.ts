@@ -132,7 +132,7 @@ test("publicDisponible : domaines fc/fd légitimes et IPv4 publics acceptés, pr
   const orig = process.env.LPWS_URL_PUBLIQUE
   const cas: [string, boolean][] = [
     ["https://lpws.example.com", true], ["https://fd-exemple.fr", true], ["https://fc.example.net", true],
-    ["https://8.8.8.8", true], ["https://192.168.1.1", false], ["https://10.0.0.1", false],
+    ["https://203.0.113.10", true], ["https://192.168.1.1", false], ["https://10.0.0.1", false],
     ["https://127.0.0.1", false], ["https://localhost", false], ["https://app.localhost", false],
     ["https://[::1]", false], ["https://[fe80::1]", false], ["https://[fd00::1]", false],
     ["http://lpws.example.com", false], ["https://u:p@lpws.example.com", false], ["https://lpws.example.com/?x=1", false],

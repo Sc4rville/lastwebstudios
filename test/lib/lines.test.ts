@@ -96,9 +96,9 @@ test("textCollector: decodes once (no \"�\" whatever the splitting); bounded, 
 })
 
 test("guard: no process reader in the product decodes or splits a piece of the pipe on its own", () => {
-  // the product's code copied into the workspace (tests and the third-party "impeccable" skill aside); the SMTP verifier
+  // the product's code copied into the workspace (tests, the landing-page service lpws/ with its own package, and the third-party "impeccable" skill aside); the SMTP verifier
   // (sock.on) already buffers its answers up to the final line
-  const SKIP = new Set(["node_modules", "test", "output", "closing", "website", "data", "sessions", "ecom", "video", "fonts", "templates", ".git", ".oss-build", ".sandbox"])
+  const SKIP = new Set(["node_modules", "test", "output", "closing", "website", "data", "sessions", "ecom", "video", "fonts", "templates", ".git", ".oss-build", ".sandbox", "lpws"])
   const files: string[] = []
   const walk = (d: string) => {
     for (const e of readdirSync(d, { withFileTypes: true })) {

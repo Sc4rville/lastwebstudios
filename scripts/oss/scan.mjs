@@ -64,6 +64,7 @@ function ipOk(a, b, c, d) {
   if (x === 172 && y >= 16 && y <= 31) return true
   if (x === 192 && y === 168) return true
   if (x === 169 && y === 254) return true
+  if (x === 100 && y >= 64 && y <= 127) return true // shared address space (RFC 6598: carrier NAT, Tailscale)
   if (x === 192 && y === 0 && z === 2) return true
   if (x === 198 && y === 51 && z === 100) return true
   if (x === 203 && y === 0 && z === 113) return true
